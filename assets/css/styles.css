@@ -822,7 +822,7 @@ img {
   .info__container {
     grid-template-columns: initial;
   }
-
+  
   .about {
     grid-template-columns: repeat(2, 350px);
     align-items: center;
